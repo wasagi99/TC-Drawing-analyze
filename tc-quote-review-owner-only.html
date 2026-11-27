@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="(주)티시테크 제작 견적검토 공개 진입 페이지" />
+  <title>티시테크 제작 견적검토</title>
+  <style>
+    :root {
+      --ink: #132b2f;
+      --muted: #5d6c6d;
+      --teal: #0b5f62;
+      --teal-deep: #073f42;
+      --lime: #bbd450;
+      --paper: #f5f7f6;
+      --line: #d6e3de;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 28px;
+      color: var(--ink);
+      font-family: "Noto Sans KR", Pretendard, "Apple SD Gothic Neo", Arial, sans-serif;
+      background:
+        radial-gradient(circle at 70% 20%, #e1f1eb 0, transparent 31%),
+        linear-gradient(135deg, #f8faf8 0%, var(--paper) 100%);
+    }
+    main { width: min(100%, 760px); }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      margin-bottom: 48px;
+    }
+    .brand img {
+      width: 76px;
+      height: 52px;
+      padding: 5px;
+      object-fit: contain;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .brand div { border-left: 1px solid var(--line); padding-left: 13px; }
+    .brand strong { display: block; font-size: 13px; letter-spacing: .07em; }
+    .brand span { display: block; margin-top: 3px; color: var(--muted); font-size: 11px; }
+    .eyebrow { margin: 0; color: var(--teal); font-size: 11px; font-weight: 800; letter-spacing: .15em; }
+    h1 {
+      max-width: 660px;
+      margin: 12px 0 18px;
+      font-size: clamp(34px, 7vw, 68px);
+      line-height: 1.04;
+      letter-spacing: -.075em;
+    }
+    .intro { max-width: 590px; margin: 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
+    .notice {
+      display: flex;
+      gap: 12px;
+      max-width: 650px;
+      margin: 36px 0 27px;
+      padding: 17px 18px;
+      background: rgba(255, 255, 255, .72);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--lime);
+      border-radius: 9px;
+    }
+    .notice b { display: block; margin-bottom: 4px; font-size: 13px; }
+    .notice span { color: var(--muted); font-size: 12px; line-height: 1.65; }
+    .lock {
+      flex: 0 0 auto;
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      color: white;
+      background: var(--teal);
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 20px;
+      border-radius: 7px;
+      color: white;
+      background: var(--teal);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 800;
+      transition: transform .18s ease, background .18s ease;
+    }
+    a:hover { background: var(--teal-deep); transform: translateY(-1px); }
+    footer { margin-top: 58px; color: #899695; font-size: 10px; letter-spacing: .04em; }
+    @media (max-width: 520px) {
+      body { padding: 22px; }
+      .brand { margin-bottom: 35px; }
+      h1 { font-size: 38px; }
+      .intro { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="brand">
+      <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663662013716/zxJcDstfvGKTJzjw.png" alt="TC TECH 로고" />
+      <div>
+        <strong>TC TECH</strong>
+        <span>제작 견적검토실</span>
+      </div>
+    </header>
+
+    <p class="eyebrow">OPEN ESTIMATE REVIEW</p>
+    <h1>로그인 없이<br />누구나 사용할 수 있습니다.</h1>
+    <p class="intro">별도 계정이나 로그인 없이 바로 접속해 BOM·도면을 등록하고 견적검토서를 만들 수 있습니다. 작업 자료는 접속한 브라우저별로 분리되어 다른 사용자에게 보이지 않습니다.</p>
+
+    <section class="notice" aria-label="접근 안내">
+      <div class="lock" aria-hidden="true">🔓</div>
+      <div>
+        <b>새 모델 검토는 빈 작업공간에서 시작합니다.</b>
+        <span>신규 BOM·도면을 등록해 견적검토서를 만들고, 필요 시 기존 검토 자료를 교체·폐기합니다.</span>
+      </div>
+    </section>
+
+    <a href="https://3000-i5cnzqef79ak7qvw3tskm-3a3edd15.sg2.manus.computer/">견적검토 페이지 열기</a>
+    <footer>© TC TECH · Manufacturing Estimate Review</footer>
+  </main>
+</body>
+</html>
